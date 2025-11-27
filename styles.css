@@ -1,0 +1,122 @@
+@font-face {
+  font-family: "PP Neue Montreal";
+  src: url("fonts/ppneuemontreal-medium.ttf") format("ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  align-content: center;
+  font-family: "Poppins";
+}
+
+#bgCanvas {
+  background-image: url("images/macaron.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 150%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+p {
+  margin: 0px;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.rectangle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(231, 238, 229);
+  min-width: 650px;
+  min-height: 500px;
+  border-radius: 15px;
+  row-gap: 15px;
+}
+
+.h3withclass {
+  margin-bottom: 10px;
+  font-family: "PP Neue Montreal";
+  font-size: 50px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -2px;
+  overflow: hidden;
+}
+
+.dropdownrectangle {
+  margin-block: 10px;
+}
+
+select {
+  font-family: "Poppins";
+  font-size: 23px;
+  width: 235px;
+  height: 55px;
+  border-width: 3px;
+  border-radius: 15px;
+  padding-left: 3px;
+}
+
+input {
+  font-family: "Poppins";
+  font-size: 15px;
+  width: 456px;
+  height: 50px;
+  border-radius: 25px;
+  border-color: rgb(255, 255, 255);
+  padding-inline: 10px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.innerrectangle {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 40px;
+}
+
+.convertbutton {
+  font-family: "Poppins";
+  font-size: 17px;
+  font-weight: 500;
+  color: rgb(57, 83, 67);
+  width: 175px;
+  height: 55px;
+  border-radius: 30px;
+  border-width: 4px;
+  border-color: rgb(109, 152, 134);
+  transition: background-color 0.1s, color 0.1s;
+  outline: none;
+}
+
+.convertbutton:hover {
+  background-color: rgb(123, 190, 155);
+  color: azure;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+#result {
+  font-size: 20px;
+}
